@@ -101,6 +101,11 @@ cp ${FINDER_APP_DIR}/../conf/username.txt ${OUTDIR}/rootfs/home/conf/
 cp ${FINDER_APP_DIR}/../conf/assignment.txt ${OUTDIR}/rootfs/home/conf/
 sed -i 's#\.\./conf/#conf/#g' ${OUTDIR}/rootfs/home/finder-test.sh
 
+mkdir -p ${OUTDIR}/rootfs/etc/finder-app/conf
+cp ${FINDER_APP_DIR}/../conf/username.txt ${OUTDIR}/rootfs/etc/finder-app/conf/
+cp ${FINDER_APP_DIR}/../conf/assignment.txt ${OUTDIR}/rootfs/etc/finder-app/conf/
+cp ${FINDER_APP_DIR}/writer ${FINDER_APP_DIR}/finder.sh ${OUTDIR}/rootfs/usr/bin/
+
 sudo chown -R root:root ${OUTDIR}/rootfs
 
 cd ${OUTDIR}/rootfs
