@@ -4,7 +4,7 @@ NAME=aesdsocket
 case "$1" in
 	start)
 		echo "Starting $NAME"
-		start-stop-daemon -S -n "NAME" -a "DAEMON" -- -d
+		start-stop-daemon -S -n "$NAME" -a "$DAEMON" -- -d
 		;;
 	stop)
 		echo "Stopping $NAME"
